@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio Profissional - UNINTER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho com Menu de Navegação -->
+    <header>
+        <nav id="navbar">
+            <div class="logo">Meu Portfólio</div>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <button id="theme-toggle">Alternar Tema</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção Sobre Mim -->
+        <section id="sobre" class="section">
+            <h1>Sobre Mim</h1>
+            <div class="content">
+                <p>Olá,</p>
+                    Me chamo Jéferson Rodrigo Martins, conhecido como Jéff.</p>
+                    Minha trajetória profissional, começou cedo, mais precisamente, em 2004, onde cursei “Aprendizagem Comercial - SENAC”, desde então, a busca por conhecimento e oportunidades foi constante. Sempre fui uma pessoa "inquieta", que não se acomoda, e por conta disso, adquiri experiência em diversas áreas, sempre visando o crescimento profissional e evolução de habilidades.</p>
+                    Atualmente, sigo buscando conhecimento, agora na área de tecnologia, que aliás, sempre foi um assunto do qual me interessei, então, por que não estudar e fazer desta uma carreira profissional, através da graduação em Ciência da Computação e diversos cursos dedicados?</p>
+                    Meu objetivo é, assim como a própria tecnologia, estar em constante evolução e tornar-me um excelente profissional na área, atuando em projetos inovadores e contribuindo para o crescimento de equipes e empresas.</p>
+                <p><strong>Hobbies:</strong> Leitura, ações sociais, motos, games e explorar novas tecnologias.</p>
+            </div>
+        </section>
+
+        <!-- Seção Formação -->
+        <section id="formacao" class="section">
+            <h1>Formação Acadêmica</h1>
+            <div class="content">
+                <ul>
+                    <li>
+                        <strong>Graduação em Ciência da Computação</strong><br>
+                        UNINTER - Em andamento
+                    </li>
+                    <li>
+                        <strong>Técnico em Comercio Exterior</strong><br>
+                        Instituição Evangélica de Novo Hamburgo
+                    </li>
+                    <li>
+                        <strong>Para mais informações, acesse o link abaixo:</strong><br>
+                        <a href="https://www.linkedin.com/in/jeff-martins" target="_blank">
+                        LinkedIn
+                    </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Seção Portfólio -->
+        <section id="portfolio" class="section">
+            <h1>Meu Portfólio</h1>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <h3>Ação Social "Dia Mundial da Sindrome de Down"</h3>
+                    <a href="https://www.instagram.com/reel/DWObTBJEdAr/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank">
+                        Ver no instagram
+                    </a>
+                </div>
+                <div class="portfolio-item">
+                    <h3>Ação Social de Páscoa</h3>
+                    <a href="https://www.instagram.com/reel/DXhQRjgEYaw/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank">
+                        Ver no instagram
+                    </a>
+                </div>
+                <div class="portfolio-item">
+                    <h3>Portfólio de Projetos de Programação</h3>
+                    <a href="https://github.com/Jeff-Dookie?tab=repositories" target="_blank">
+                        Ver no GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Contato -->
+        <section id="contato" class="section">
+            <h1>Contato</h1>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                </div>
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+            <div id="form-message" class="hidden"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Desenvolvido para Atividade Prática UNINTER</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
